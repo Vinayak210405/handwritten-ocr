@@ -1,7 +1,15 @@
+# Datasets
+data/
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
 # Python
 __pycache__/
 *.pyc
-*.pyo
 
 # Virtual environments
 venv/
@@ -11,30 +19,9 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# OCR datasets
-data/
-datasets/
-IIIT5K/
-
-# Images
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.tif
-*.tiff
-
-# Trained models
-*.pt
-*.pth
-*.ckpt
-*.h5
-*.onnx
-
 # Logs
-logs/
 *.log
 
 # OS files
-.DS_Store
 Thumbs.db
+.DS_Store
